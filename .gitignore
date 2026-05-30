@@ -1,0 +1,17 @@
+# Banco local (gerado em runtime)
+movara.db
+
+# Arquivos enviados pelos usuários
+uploads/*
+!uploads/.gitkeep
+
+# Segredos
+.streamlit/secrets.toml
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.DS_Store
